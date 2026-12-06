@@ -1,46 +1,11 @@
-# Curtis Leggett
+When this all started and you're the person figuring out how to build AI systems, you were also the one who had to work on figuring out how to secure them. There wasn't much of a playbook, no mature framework to pull off the shelf and deploy. You were working from first principles. That's where I've spent the last two years, building DivergentSynapse, a multi-agent AI coordination platform.
 
-**Systems Infrastructure Engineer | Automation | Distributed AI Systems**
+I came at it from the other direction though. Deep in the trenches of systems administration, you learn what technology looks like when people actually rely on it. You learn even faster what it means when it goes down. I worked the tickets, the outages, the late-night troubleshooting, the environments where people lean on infrastructure they can't always see clearly.
 
-I came into AI engineering from the infrastructure side. Years of systems administration taught me what technology looks like when people actually rely on it, and what happens when it goes down.
+The foundation is enterprise infrastructure: Security Operations, high-level NOC escalation, large-scale endpoint management, manufacturing IT, SCCM/MECM, PowerShell automation, vulnerability remediation.
 
-My background spans enterprise infrastructure, manufacturing IT, security operations, NOC escalation, SCCM/MECM, endpoint management, PowerShell automation and vulnerability remediation.
+The challenge wasn't just the scale. It was the distance. A lot of that work was remote. No onsite access, no hands on the machines, no watching a script run in real time on hardware halfway around the world. That changes how you build. Every action has to report what it did. Every failure has to fail safely. So I built for visibility: a PowerShell remediation and intelligence platform with self-healing behavior and SQL reporting that turned invisible infrastructure into something a manager could actually see and act on.
 
-Much of that work involved systems I could not physically reach. Every action needed to report what it did. Failures needed to be visible, and automation needed to behave safely when conditions changed. I built PowerShell remediation and intelligence tools with SQL reporting to make those environments easier to understand and maintain.
+Then I heard AI was learning to write code. Started working with it and hit the wall fast: it forgets everything. Every chat starts from zero, every mistake gets made again the next task, decisions vanish the second the window closes. So I started building the bridge that helps it remember. DivergentSynapse runs on Postgres and pgvector for memory, a fleet of MCP servers underneath for file, database, and system access, and a layer on top where Claude, GPT, and Gemini reason through a decision together instead of each one guessing alone.
 
-## Divergent Cortex
-
-I created [Divergent Cortex](https://github.com/DivergentCortex) to investigate how artificial intelligence could operate as a coordinated engineering organization rather than a collection of isolated conversations.
-
-The problems became familiar quickly. Agents forgot previous decisions, repeated mistakes, lacked reliable evidence and needed boundaries around the systems they could change. My work has been about solving those problems at the infrastructure level.
-
-| System | What it does |
-| --- | --- |
-| Synapse | Coordinates AI specialists, assignments, decisions, independent reviews and human oversight. |
-| MyelinDrite | Manages multi-provider agent execution, specialist environments and process-bound identity. |
-| Axon | Governs agent operations and preserves evidence of changes to the systems they work on. |
-| Palimpsest | Collects AI working history, usage, quotas and evidence across providers. |
-| Visage | Brings engineering activity and operational infrastructure into a shared visual environment. |
-
-These are systems under active development. They are part of an independent engineering initiative, not claims about a finished commercial product.
-
-## Public projects
-
-| Project | Engineering focus |
-| --- | --- |
-| [Dowser](https://github.com/DivergentCortex/Dowser) | PowerShell filesystem reconnaissance, integrity checks, dependency analysis and reporting. |
-| [Witness](https://github.com/DivergentCortex/Witness) | Cross-platform PowerShell logging, live diagnostics and CMTrace-compatible records. |
-| [Groundskeeper](https://github.com/DivergentCortex/Groundskeeper) | Safe maintenance of AI agent plugin caches, with process-aware retention and preview. |
-| [Cortex Counsel](https://github.com/DivergentCortex/Cortex-Counsel-Demo) | An earlier experiment in multi-model collaboration, preserved as a recorded engineering investigation. |
-
-## Engineering interests
-
-- Enterprise infrastructure and endpoint automation
-- Security, operational accountability and reliable execution
-- PowerShell, Python, TypeScript, SQL and PostgreSQL
-- Distributed AI systems and multi-agent engineering
-- Observability, evidence preservation and organizational memory
-
-Systems infrastructure and AI infrastructure have never felt like two different worlds to me. The same problems keep showing up at different layers: how to see what is happening, how to recover when something fails, and how to make complicated work repeatable.
-
-[Explore Divergent Cortex](https://github.com/DivergentCortex)
+That's the thread through all of it. I notice what's broken because I'm paying attention. Systems infrastructure and AI infrastructure have never felt like two different worlds to me. Same instinct, aimed at different layers: make the invisible visible, make the fragile repeatable, build the bridges that let people and systems act with confidence.
